@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://okantokat.github.io/sitemap.xml
